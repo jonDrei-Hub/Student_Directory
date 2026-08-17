@@ -1,0 +1,54 @@
+.card {
+  background-color: #ffffff;
+  border: 2px solid #dbe3ec;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 16px rgba(0, 0, 0, 0.12);
+}
+
+.probation {
+  border: 2px solid #dc2626;
+  background-color: #fff5f5;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.header h2 {
+  margin: 0;
+  color: #1e293b;
+}
+
+.badge {
+  background-color: #facc15;
+  color: #713f12;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.details {
+  color: #475569;
+}
+
+.details p {
+  margin: 8px 0;
+}
+
+.details strong {
+  color: #1e293b;
+}
